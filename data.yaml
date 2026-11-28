@@ -1,0 +1,10 @@
+# Dataset configuration (Roboflow YOLO export layout). Class order must match the labels.
+path: dataset            # folder that contains train/, valid/ and test/
+train: train/images
+val: valid/images
+test: test/images
+names:
+  0: grade-1
+  1: grade-2
+  2: grade-3
+  3: grade-4

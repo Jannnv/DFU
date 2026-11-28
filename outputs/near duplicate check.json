@@ -1,0 +1,44 @@
+{
+ "valid_vs_train": {
+  "n_pairs_dist_le_20": 1,
+  "n_pairs_dist_le_40": 2,
+  "closest_dists": [
+   13,
+   31,
+   51,
+   55,
+   56,
+   57,
+   58,
+   58
+  ]
+ },
+ "test_vs_train": {
+  "n_pairs_dist_le_20": 6,
+  "n_pairs_dist_le_40": 10,
+  "closest_dists": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   2,
+   22,
+   35
+  ]
+ },
+ "test_vs_valid": {
+  "n_pairs_dist_le_20": 0,
+  "n_pairs_dist_le_40": 0,
+  "closest_dists": [
+   48,
+   57,
+   58,
+   59,
+   62,
+   62,
+   63,
+   64
+  ]
+ }
+}
