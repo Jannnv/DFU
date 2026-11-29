@@ -1,0 +1,170 @@
+{
+  "settings": {
+    "val": "/content/outputs/validation predictions.json",
+    "test": "/content/outputs/test predictions.json",
+    "out": "/content/outputs/results main",
+    "threshold": null,
+    "iou": 0.5,
+    "smooth": 0.1,
+    "boot": 2000,
+    "seed": 0,
+    "groups_test": null,
+    "dpi": 600,
+    "no_figures": false
+  },
+  "threshold_selection": {
+    "threshold": 0.436,
+    "threshold_unsmoothed_argmax": 0.432,
+    "smoothing_fraction": 0.1,
+    "macro_f1_at_threshold": 0.7872185453261014,
+    "macro_f1_max_unsmoothed": 0.7897100218537698,
+    "split": "validation",
+    "n_images": 179
+  },
+  "test": {
+    "n_images": 359,
+    "threshold": 0.436,
+    "iou": 0.5,
+    "confusion_matrix": [
+      [
+        88,
+        4,
+        2,
+        1,
+        23
+      ],
+      [
+        0,
+        167,
+        7,
+        0,
+        11
+      ],
+      [
+        0,
+        8,
+        65,
+        0,
+        13
+      ],
+      [
+        0,
+        0,
+        0,
+        21,
+        2
+      ],
+      [
+        27,
+        24,
+        12,
+        2,
+        0
+      ]
+    ],
+    "rows": [
+      {
+        "class": "Grade 1",
+        "instances": 115,
+        "TP": 88,
+        "FP": 30,
+        "FN": 27,
+        "precision": 0.7457627118644068,
+        "recall": 0.7652173913043478,
+        "f1": 0.7553648068669528,
+        "map50": 0.7939261703980317,
+        "precision_lo": 0.6694198213809651,
+        "precision_hi": 0.8200128205128204,
+        "recall_lo": 0.6859504132231405,
+        "recall_hi": 0.8415841584158416,
+        "f1_lo": 0.687488072519084,
+        "f1_hi": 0.81448055028463,
+        "map50_lo": 0.7233013628193444,
+        "map50_hi": 0.8682909856393768
+      },
+      {
+        "class": "Grade 2",
+        "instances": 203,
+        "TP": 167,
+        "FP": 18,
+        "FN": 36,
+        "precision": 0.9027027027027027,
+        "recall": 0.8226600985221675,
+        "f1": 0.8608247422680413,
+        "map50": 0.8916989605941763,
+        "precision_lo": 0.8579865489701556,
+        "precision_hi": 0.9447513812154696,
+        "recall_lo": 0.7699530516431925,
+        "recall_hi": 0.8717980295566502,
+        "f1_lo": 0.822851266984943,
+        "f1_hi": 0.8963418904147025,
+        "map50_lo": 0.8514524865296496,
+        "map50_hi": 0.9295101240092645
+      },
+      {
+        "class": "Grade 3",
+        "instances": 86,
+        "TP": 65,
+        "FP": 21,
+        "FN": 21,
+        "precision": 0.7558139534883721,
+        "recall": 0.7558139534883721,
+        "f1": 0.7558139534883721,
+        "map50": 0.7955884854501567,
+        "precision_lo": 0.6736331500392773,
+        "precision_hi": 0.8372165697674419,
+        "recall_lo": 0.6521739130434783,
+        "recall_hi": 0.8522961843202668,
+        "f1_lo": 0.6799934640522877,
+        "f1_hi": 0.8192797622206889,
+        "map50_lo": 0.7121959377685271,
+        "map50_hi": 0.874890334184949
+      },
+      {
+        "class": "Grade 4",
+        "instances": 24,
+        "TP": 21,
+        "FP": 2,
+        "FN": 3,
+        "precision": 0.9130434782608695,
+        "recall": 0.875,
+        "f1": 0.8936170212765957,
+        "map50": 0.9035964025877818,
+        "precision_lo": 0.7727272727272727,
+        "precision_hi": 1.0,
+        "recall_lo": 0.7142857142857143,
+        "recall_hi": 1.0,
+        "f1_lo": 0.7586206896551724,
+        "f1_hi": 0.9818181818181818,
+        "map50_lo": 0.7617101502392344,
+        "map50_hi": 0.995
+      },
+      {
+        "class": "All classes (macro)",
+        "instances": 428,
+        "TP": 341,
+        "FP": 71,
+        "FN": 87,
+        "precision": 0.8293307115790878,
+        "recall": 0.8046728608287219,
+        "f1": 0.8164051309749905,
+        "map50": 0.8462025047575368,
+        "precision_lo": 0.7830160685020175,
+        "precision_hi": 0.8687529320546592,
+        "recall_lo": 0.7540029201114954,
+        "recall_hi": 0.8516781015614343,
+        "f1_lo": 0.772698178635166,
+        "f1_hi": 0.8534215537465017,
+        "map50_lo": 0.7992943118091322,
+        "map50_hi": 0.8911803910065831
+      }
+    ],
+    "bootstrap": {
+      "replicates": 2000,
+      "seed": 0,
+      "unit": "image",
+      "level": 0.95,
+      "method": "percentile"
+    }
+  }
+}
