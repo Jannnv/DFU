@@ -1,0 +1,12 @@
+# data are restricted and must never be committed
+train/
+valid/
+test/
+*.jpg
+*.jpeg
+*.zip
+.env
+*.key
+__pycache__/
+.ipynb_checkpoints/
+runs/
