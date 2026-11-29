@@ -1,8 +1,0 @@
-# training / prediction export (GPU or CPU)
-ultralytics==8.3.195
-# the reported run used torch 2.14.1 (CUDA 13.0); any recent PyTorch supported by ultralytics 8.3.195 works
-torch
-# evaluation only (CPU, no ultralytics needed)
-numpy
-matplotlib
-pillow
